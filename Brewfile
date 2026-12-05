@@ -157,14 +157,15 @@ cask "claude-code@latest"
 cask "cmux"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
-# Write, edit, and chat about your code with AI
-cask "cursor"
 # Command-line agent for Cursor
 cask "cursor-cli"
 # Client for the Dropbox cloud storage service
 cask "dropbox"
 # Email client
 cask "fastmail"
+# Collaborative team software
+cask "figma"
+# Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
@@ -182,6 +183,8 @@ cask "google-gemini"
 cask "grammarly-desktop"
 # Extensible coding agent for the terminal
 cask "grok-build"
+# Write, edit, and chat about your code with AI
+cask "grok-build-app"
 # Companion app for Home Assistant home automation software
 cask "home-assistant"
 # App to manage software development and track bugs
