@@ -209,6 +209,8 @@ cask "orbstack"
 cask "postman"
 # File sync and share software
 cask "resilio-sync"
+# Terminal multiplexer with persistent sessions
+cask "rex-app"
 # Team communication and collaboration software
 cask "slack"
 # Music streaming service
