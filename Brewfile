@@ -115,8 +115,6 @@ brew "poppler"
 brew "python@3.11"
 # Tools for and transforming and inspecting PDF files
 brew "qpdf"
-# Command-line tool which executes commands on remote servers
-brew "rex"
 # Extremely fast Python linter, written in Rust
 brew "ruff"
 # Rust toolchain installer
